@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naman Meena| Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Replace everything inside <mark>...</mark> with your own details -->
+
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="#home">Naman Meena</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="intro">
+        <p class="status">Open to internships and entry-level roles</p>
+        <h1>Hi, I'm <span class="swipe">Naman Meena</span></h1>
+        <p class="lede">I'm a <mark>Second-year B.Tech student</mark> who enjoys <mark>turning messy problems into simple tools</mark>.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">View projects</a>
+          
+        </div>
+      </div>
+      <!-- To use a photo, replace this div with: <img class="avatar" src="photo.jpg" alt="Your Name"> -->
+      <div class="avatar" aria-hidden="true">NM</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 data-reveal>About me</h2>
+      <div class="about">
+        <div data-reveal>
+          <p>Hey! I'm a passionate Engineering student pursuing B.Tech, with a strong interest in technology, programming, and software development.
+I'm continuously learning and exploring new technologies, especially C, C++, HTML, CSS, JavaScript, and AI development. I love turning creative ideas into real-world projects and building things that are both useful and interesting.</p>
+          
+        </div>
+        <dl class="card facts" data-reveal>
+          <div><dt>Degree</dt><dd>B.Tech, CSE</dd></div>
+          <div><dt>College</dt><dd>SISTec-R</dd></div>
+          <div><dt>CGPA</dt><dd>6.0 / 10</dd></div>
+          <div><dt>Based in</dt><dd>Bhopal, India</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 data-reveal>Skills</h2>
+      <div class="three">
+        <div class="card" data-reveal>
+          <h3>Comfortable with</h3>
+          <ul class="chips"><li><mark>HTML</mark></li><li><mark>CSS</mark></li><li><mark>JavaScript</mark></li></ul>
+        </div>
+        <div class="card" data-reveal>
+          <h3>Used in a project</h3>
+          <ul class="chips"><li><mark>html</mark></li><li><mark>css</mark></li><li><mark>JavaScript</mark></li></ul>
+        </div>
+        <div class="card" data-reveal>
+          <h3>Learning now</h3>
+          <ul class="chips"><li><mark>JAVA</mark></li><li><mark>Python</mark></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 data-reveal>Projects</h2>
+      <div class="three">
+        
+        <article class="card project" data-reveal>
+          <h3><mark>Cloude-Based Bus Pass System</mark></h3>
+          <p><mark>Instant AI reesponses and improved user interaction</mark></p>
+          <p class="result">Result: <mark>Developed a working prototype to demonstrate online bus pass booking and digital ticket management </mark></p>
+          <ul class="chips"><li><mark>openAI API</mark></li><li><mark>HTML,CSS,JavaScript</mark></li></ul>
+
+        </article>
+        <article class="card project" data-reveal>
+          <h3><mark>Good-Measure-calculator</mark></h3>
+          <p><mark>I created Good Measure Calculator to make measurement calculations easier, faster, and more accurate. The project helps users perform measurement-related calculations through a simple and user-friendly interface. I built it to improve my programming and problem-solving skills.</mark></p>
+          <p class="result">Result: <mark>Successfully developed a measurement calculator with a simple interface. I learned how to implement calculation logic, handle user inputs, and improve my frontend development skills.</mark></p>
+          <ul class="chips"><li><mark>html</mark></li><li><mark>css&jJavascript</mark></li></ul>
+    
+        </article>
+      </div>
+    </section>
+
+   
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 data-reveal>Contact</h2>
+      <p class="lede" data-reveal>I'd be glad to hear about <mark>internships, entry-level roles or projects</mark>.</p>
+      <div class="email" data-reveal>
+        <a id="email" href="mailto:you@example.com"><mark>namanmeena776@gmail.com</mark></a>
+        <button class="btn ghost" id="copy" type="button">Copy email</button>
+      </div>
+      <div class="three">
+        <a class="card link" data-reveal href="https://www.linkedin.com/" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/Naman Meena</a>
+        <a class="card link" data-reveal href="https://github.com/" target="_blank" rel="noopener"><small>GitHub</small>github.com/Naman776-exe</a>
+        <div class="card link" data-reveal><small>Phone</small>+91 6260076585</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">&copy; 2026 <mark>Naman Meena</mark></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
