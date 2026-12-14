@@ -60,7 +60,6 @@ Open to internship opportunities and entry-level roles.
 Add your preferred contact details and profile links here:
 
 -   **GitHub:** https://github.com/Naman776-exe
--   **LinkedIn:** Add your LinkedIn profile URL
 -   **Email:** namanmeena776@gmail.com
 
 ------------------------------------------------------------------------
